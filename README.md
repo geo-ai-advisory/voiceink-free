@@ -36,9 +36,9 @@
 
 ## Системные требования
 
-- macOS **14.4+** (Sonoma)
-- Apple Silicon (M1/M2/M3/M4) — рекомендуется (Metal GPU acceleration)
-- ~1 GB места (app 65 MB + модель Whisper ~800 MB)
+- macOS **15.0+** (Sequoia) — с версии 2.0; для macOS 14 бери [релиз v1.76](../../releases/tag/v1.76)
+- Apple Silicon (M1/M2/M3/M4) — сборка arm64
+- ~1 GB места (app ~80 MB + модель Whisper ~800 MB)
 
 ## Откуда это
 
